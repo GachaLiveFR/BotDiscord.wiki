@@ -1,3 +1,7 @@
-<Title>Bienvenue sur notre wiki</Title>
-<h1>Mon nom est GachaLiveFR et je suis en cours de développement pour créer un bot Discord modération et musique, je met mon code FreeLicence et j'accepte votre aide pour l'améliorer. 
-Merci<h1>
+Bienvenue sur notre wiki
+
+
+Mon nom est GachaLiveFR et je suis en cours de développement pour créer un bot Discord modération et musique, je met mon code FreeLicence et j'accepte votre aide pour l'améliorer. 
+
+
+Merci
